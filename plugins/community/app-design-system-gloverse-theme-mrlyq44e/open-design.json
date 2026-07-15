@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "app-design-system-gloverse-theme-mrlyq44e",
+  "title": "App Design System — Gloverse Theme",
+  "version": "0.1.0",
+  "description": "This file is the implementation reference for recreating the visual language shown in the supplied Gloverse brand screens. The product should feel like a premium editorial brand manual translated into a functional web ap",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

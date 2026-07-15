@@ -1,0 +1,19 @@
+{
+  "candidateId": "31a416b7-f042-48f5-aa19-1a184185ff9d",
+  "projectId": "f1568bcc-465b-4703-84b6-8e2b97319799",
+  "runId": "15b032d2-c1c6-4c73-ad9d-62d54bb0e152",
+  "conversationId": "721c9fb5-ada5-4151-b8d9-1d5e7162e2c6",
+  "provenance": {
+    "summary": "Detected from design_1_.md after a successful run.",
+    "detectedAt": 1784111846110
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "design_1_.md",
+      "label": "design_1_.md",
+      "size": 17382,
+      "copied": true
+    }
+  ]
+}
